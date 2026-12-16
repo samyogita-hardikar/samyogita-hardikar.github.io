@@ -252,12 +252,11 @@ exclude:
   - migrations/
   - vendor
   - _pages/dropdown.md
-  - _pages/repositories.md 
+  - _pages/repositories.md
   - _pages/teaching.md
   - _pages/people.md
   - _pages/projects.md
   - _pages/submenues.md
-
 keep_files:
   - CNAME
   - .nojekyll
