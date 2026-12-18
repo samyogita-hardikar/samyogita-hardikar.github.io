@@ -32,4 +32,7 @@ latest_posts:
     font-family: 'Jost', sans-serif;
   }
 </style>
-Test
+
+ Try out some sample text. 
+ See what **bold** looks like. 
+ See what _itallic_ looks like. 
