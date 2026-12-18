@@ -1,11 +1,4 @@
 ---
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Jost:wght@100..900&display=swap');
-  body, p, h1, h2, h3, h4, h5, h6, a, li, span, div {
-    font-family: 'Jost', sans-serif;
-  }
-</style>
-
 layout: about
 title: about
 permalink: /
@@ -33,5 +26,10 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Jost:wght@100..900&display=swap');
+  body, p, h1, h2, h3, h4, h5, h6, a, li, span, div {
+    font-family: 'Jost', sans-serif;
+  }
+</style>
 Test
